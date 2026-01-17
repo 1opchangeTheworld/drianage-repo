@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drainage Cell - แผ่นระบายน้ำคุณภาพสูง</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .product-card:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+    <nav class="fixed w-full bg-white/90 backdrop-blur-md shadow-sm z-50">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-blue-600">Sample Product</h1>
+            <div class="space-x-6">
+                <a href="index.html" class="hover:text-blue-600">หน้าแรก</a>
+                <a href="about.html" class="hover:text-blue-600">เกี่ยวกับเรา</a>
+                <a href="#products" class="hover:text-blue-600">สินค้า</a>
+                <a href="#contact" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">ติดต่อสอบถาม</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="pt-32 pb-20 px-4 bg-gradient-to-b from-blue-50 to-white text-center relative overflow-hidden">
+        <!-- Background Image -->
+        <div class="absolute inset-0 bg-cover bg-center opacity-10" style="background-image: url('https://example.com/drainage-background.jpg');"></div>
+        
+        <!-- Floating Elements -->
+        <div class="absolute top-10 left-10 w-16 h-16 bg-blue-200 rounded-full opacity-50 animate-bounce"></div>
+        <div class="absolute top-20 right-20 w-12 h-12 bg-green-200 rounded-full opacity-50 animate-pulse"></div>
+        <div class="absolute bottom-20 left-20 w-20 h-20 bg-yellow-200 rounded-full opacity-50 animate-ping"></div>
+        
+        <div class="relative z-10">
+            <h2 class="text-4xl md:text-5xl font-extrabold mb-4 text-blue-800">แผ่นระบายน้ำ</h2>
+            <h2 class="text-4xl md:text-2xl font-extrabold mb-4 text-grey-500">Drainage Cell</h2>
+            <p class="text-lg text-gray-600 max-w-2xl mx-auto mb-8">
+            </p>
+            
+            <!-- Additional Elements -->
+            <div class="flex justify-center gap-8 mb-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-2">
+                        <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <p class="text-sm text-gray-500">ระบายน้ำรวดเร็ว</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-2">
+                        <svg class="w-8 h-8 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <p class="text-sm text-gray-500">คุณภาพสูง</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-2">
+                        <svg class="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1"></path>
+                        </svg>
+                    </div>
+                    <p class="text-sm text-gray-500">ราคาเหมาะสม</p>
+                </div>
+            </div>
+            
+            <div class="flex justify-center gap-4">
+                <a href="#products" class="px-8 py-3 bg-blue-600 text-white rounded-full font-semibold shadow-lg hover:bg-blue-700 transition">ดูสินค้า</a>
+                <a href="#contact" class="px-8 py-3 bg-gray-600 text-white rounded-full font-semibold shadow-lg hover:bg-gray-700 transition">ติดต่อเรา</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="max-w-6xl mx-auto py-20 px-4s">
+        <h3 class="text-3xl font-bold text-center mb-12">สินค้าของเรา</h3>
+        
+        <div id="product-grid" class="grid md:grid-cols-3 gap-8">
+            </div>
+    </section>
+
+    <section id="contact" class="bg-gray-100 py-20 px-4">
+        <div class="max-w-xl mx-auto bg-white p-8 rounded-2xl shadow-xl">
+            <h3 class="text-2xl font-bold mb-6 text-center">ขอใบเสนอราคา</h3>
+            <form id="contactForm" class="space-y-4">
+                <input type="text" placeholder="ชื่อของคุณ" class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-blue-500 outline-none" required>
+                <input type="email" placeholder="อีเมล" class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-blue-500 outline-none" required>
+                <select id="selectedProduct" class="w-full p-3 border rounded-lg outline-none">
+                    <option value="">เลือกสินค้าที่สนใจ</option>
+                </select>
+                <textarea placeholder="ข้อความเพิ่มเติม..." class="w-full p-3 border rounded-lg h-32 outline-none"></textarea>
+                <button type="submit" class="w-full bg-blue-600 text-white py-3 rounded-lg font-bold hover:bg-blue-700 transition">ส่งข้อมูล</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center border-t border-gray-200">
+        <p class="text-gray-500">© 2026 DrainagePro Thailand. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // 1. Product Data
+        const products = [
+            {
+                id: 1,
+                name: "Drainage Cell 25mm",
+                desc: "เหมาะสำหรับจัดสวนบนดาดฟ้า ระบายน้ำได้รวดเร็ว",
+                price: "120 - 150 บาท/ตร.ม.",
+                image: "https://matiply.com/wp-content/uploads/2021/06/drainage-cell-feature-2.jpg"
+            },
+            {
+                id: 2,
+                name: "Drainage Cell 30mm (Heavy Duty)",
+                desc: "รับน้ำหนักได้สูงถึง 100 ตัน/ตร.ม. สำหรับงานโครงสร้าง",
+                price: "180 - 220 บาท/ตร.ม.",
+                image: "https://matiply.com/wp-content/uploads/2021/06/drainage-cell-application-1.jpg"
+            },
+            {
+                id: 3,
+                name: "แผ่นใยสังเคราะห์ (Geotextile)",
+                desc: "ใช้งานร่วมกับแผ่นระบายน้ำเพื่อกรองเศษดินและทราย",
+                price: "25 - 45 บาท/ตร.ม.",
+                image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPi4XYV0XTuGym1gn_isfVu3EPkgulNK8DHg&s"
+            }
+        ];
+
+        // 2. Render Products
+        const grid = document.getElementById('product-grid');
+        const selectDropdown = document.getElementById('selectedProduct');
+
+        products.forEach(product => {
+            // Create Card
+            const card = `
+                <div class="bg-white rounded-xl overflow-hidden shadow-md product-card border border-gray-100">
+                    <img src="${product.image}" alt="${product.name}" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h4 class="text-xl font-bold mb-2">${product.name}</h4>
+                        <p class="text-gray-600 mb-4 text-sm">${product.desc}</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-blue-600 font-bold">${product.price}</span>
+                            <button onclick="scrollToContact('${product.name}')" class="text-sm bg-gray-100 px-3 py-1 rounded hover:bg-gray-200">สนใจ</button>
+                        </div>
+                    </div>
+                </div>
+            `;
+            grid.innerHTML += card;
+
+            // Add to dropdown
+            const option = document.createElement('option');
+            option.value = product.name;
+            option.textContent = product.name;
+            selectDropdown.appendChild(option);
+        });
+
+        // 3. Helper Functions
+        function scrollToContact(productName) {
+            document.getElementById('selectedProduct').value = productName;
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // 4. Form Submission
+        document.getElementById('contactForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('ขอบคุณที่สนใจสินค้า! ทีมงานจะติดต่อกลับโดยเร็วที่สุด');
+        });
+    </script>
+</body>
+</html>
